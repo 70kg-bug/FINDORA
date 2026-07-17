@@ -1,2 +1,2 @@
-# FINDORA
-FINDORA source code.
+# FINORA
+FINORA source code.
